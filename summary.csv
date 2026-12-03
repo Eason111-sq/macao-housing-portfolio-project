@@ -1,0 +1,5 @@
+kind,label,period,value,unit
+rppi,Study-period peak,2018-07,270.7,index points
+rppi,Final observation,2026-09,183.3,index points
+mae,XGBoost A,3-step holdout,3.177692993632907,index points
+mae,Naive baseline,3-step holdout,3.55,index points
