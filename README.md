@@ -1,6 +1,14 @@
 # Macao Housing Intelligence · Portfolio Case Study
 
-CISC7204, University of Macau, Team 03. This personal portfolio extract focuses on two results from the course project. My assigned role was coordinator and liaison, and my presentation section covered housing prices, district declarations and interpretation.
+CISC7204, University of Macau, Team 03. This portfolio case study covers the Macao housing market and my contribution to Part 6, the interactive dashboard built with Plotly Dash.
+
+## My contribution: Part 6, Interactive Dashboard
+
+I was responsible for Part 6 and demonstrated how users can explore the team's housing-market analysis and price forecasts through the Dash interface. My walkthrough connected the dashboard controls and callbacks with the prepared data, so viewers could see which selections changed a chart and how to interpret the result.
+
+- In **Housing Market**, I demonstrated the market-segment filter and explained how the DSEC residential property price index differs from DSF transaction statistics.
+- In **Regional Intelligence**, I showed how to compare district declaration counts while keeping the reporting month fixed.
+- In **Forecast Studio**, I demonstrated switching between the 80% and 95% prediction intervals while keeping the model, forecast horizon and information date fixed. I used **Data & Methodology** to trace the charts back to their sources and reporting periods.
 
 ## Research questions
 
